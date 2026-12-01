@@ -1,6 +1,6 @@
 # 💫 About Me:
-👋 Hi, I’m Manish Katel<br><br>My strong area of interests are in in Machine learning and Web Development. I have the experience of UI/UX design with figma aswell.<br>
-<br> Just notebooks and latex commits nowadays </br>
+👋 Hi, I’m Manish Katel<br><br>My strong area of interests are in in AI, Machine learning and Web Development.<br>
+<br> Just lots of finetuning, notebooks and latex commits nowadays </br>
 
 
 ## 🌐 Socials:
